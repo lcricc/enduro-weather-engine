@@ -260,6 +260,15 @@
     "published": "2026-11-17T16:47:33Z",
     "url": "https://api.github.com/repos/lcricc/enduro-weather-engine/releases/assets/759848905"
   },
+  "4539e12ad580f25f738d3198155db1b201434a90bd5f2ab26c185dde5aaeb5d9": {
+    "key": "4539e12ad580f25f738d3198155db1b201434a90bd5f2ab26c185dde5aaeb5d9",
+    "kind": "observations",
+    "name": "observations-46182134870.tar.gz",
+    "optional": true,
+    "partial": false,
+    "published": "2026-11-28T19:39:57Z",
+    "url": "https://api.github.com/repos/lcricc/enduro-weather-engine/releases/assets/805766346"
+  },
   "467f3b6ccb75a9a1e5f298108217fb66c5b5babb55948ffd49b00e09345147a6": {
     "key": "467f3b6ccb75a9a1e5f298108217fb66c5b5babb55948ffd49b00e09345147a6",
     "kind": "observations",
@@ -340,6 +349,15 @@
     "partial": false,
     "published": "2026-11-15T13:01:00Z",
     "url": "https://api.github.com/repos/lcricc/enduro-weather-engine/releases/assets/751020373"
+  },
+  "54a8a24381232235c7f8eb8363edb0b873d125e3e9a30d52c7a6a0276ee40588": {
+    "key": "54a8a24381232235c7f8eb8363edb0b873d125e3e9a30d52c7a6a0276ee40588",
+    "kind": "observations",
+    "name": "observations-46136056361.tar.gz",
+    "optional": true,
+    "partial": false,
+    "published": "2026-11-28T10:40:50Z",
+    "url": "https://api.github.com/repos/lcricc/enduro-weather-engine/releases/assets/804192788"
   },
   "55b61890f17b96dfee544b2f7f02112be218c36315ab135e961d59c79907eb01": {
     "key": "55b61890f17b96dfee544b2f7f02112be218c36315ab135e961d59c79907eb01",
@@ -449,6 +467,15 @@
     "partial": false,
     "published": "2026-11-26T22:41:07Z",
     "url": "https://api.github.com/repos/lcricc/enduro-weather-engine/releases/assets/797990763"
+  },
+  "6aaad1a4833553d45f4a057da83ed52bcea28bb18334020e43d8078231fff7d1": {
+    "key": "6aaad1a4833553d45f4a057da83ed52bcea28bb18334020e43d8078231fff7d1",
+    "kind": "observations",
+    "name": "observations-46165472038.tar.gz",
+    "optional": true,
+    "partial": false,
+    "published": "2026-11-28T16:33:56Z",
+    "url": "https://api.github.com/repos/lcricc/enduro-weather-engine/releases/assets/805228921"
   },
   "6cec0232a4200ce085f02cf0b72d3c5c852f2d3e0bf6d1d9aabcf06f0c342e21": {
     "key": "6cec0232a4200ce085f02cf0b72d3c5c852f2d3e0bf6d1d9aabcf06f0c342e21",
@@ -594,6 +621,15 @@
     "published": "2026-11-17T22:41:18Z",
     "url": "https://api.github.com/repos/lcricc/enduro-weather-engine/releases/assets/760927077"
   },
+  "8adec31bac63e746d19fee588f3ca38afbb2460de691861b9677ff3a03e6b7e1": {
+    "key": "8adec31bac63e746d19fee588f3ca38afbb2460de691861b9677ff3a03e6b7e1",
+    "kind": "observations",
+    "name": "observations-46151719883.tar.gz",
+    "optional": true,
+    "partial": false,
+    "published": "2026-11-28T13:54:07Z",
+    "url": "https://api.github.com/repos/lcricc/enduro-weather-engine/releases/assets/804743716"
+  },
   "8c33c795f732ddebed45890f01ddbde1b230fda6f31c119e3e248f404ee988d0": {
     "key": "8c33c795f732ddebed45890f01ddbde1b230fda6f31c119e3e248f404ee988d0",
     "kind": "observations",
@@ -720,6 +756,15 @@
     "published": "2026-11-15T10:34:20Z",
     "url": "https://api.github.com/repos/lcricc/enduro-weather-engine/releases/assets/750645611"
   },
+  "a62ae6af076ffb96b6bb902cdfcf93bb6550a7f9fcd6374b43b82b37825be715": {
+    "key": "a62ae6af076ffb96b6bb902cdfcf93bb6550a7f9fcd6374b43b82b37825be715",
+    "kind": "observations",
+    "name": "observations-46123583518.tar.gz",
+    "optional": true,
+    "partial": false,
+    "published": "2026-11-28T07:59:55Z",
+    "url": "https://api.github.com/repos/lcricc/enduro-weather-engine/releases/assets/803750972"
+  },
   "a659f1ba3c624a659a8a820732207d733c03ffcd07bce9b5b8ce22bf86536cae": {
     "key": "a659f1ba3c624a659a8a820732207d733c03ffcd07bce9b5b8ce22bf86536cae",
     "kind": "observations",
@@ -764,6 +809,15 @@
     "partial": true,
     "published": "2026-11-17T06:56:05Z",
     "url": "https://api.github.com/repos/lcricc/enduro-weather-engine/actions/artifacts/14306018529/zip"
+  },
+  "b458024f0d9bf5b796a66c63adbbe315fb40ba4e82ea88250fbdd68238673439": {
+    "key": "b458024f0d9bf5b796a66c63adbbe315fb40ba4e82ea88250fbdd68238673439",
+    "kind": "observations",
+    "name": "observations-46213525752.tar.gz",
+    "optional": true,
+    "partial": false,
+    "published": "2026-11-29T01:59:45Z",
+    "url": "https://api.github.com/repos/lcricc/enduro-weather-engine/releases/assets/806728075"
   },
   "b5bfbe796d18b6cc9a2705141ea0c72c0d7fcc9a5a296b9ecaed7c8561a69955": {
     "key": "b5bfbe796d18b6cc9a2705141ea0c72c0d7fcc9a5a296b9ecaed7c8561a69955",
@@ -1044,6 +1098,15 @@
     "published": "2026-11-25T22:41:18Z",
     "url": "https://api.github.com/repos/lcricc/enduro-weather-engine/releases/assets/793426490"
   },
+  "dcde451f97a394c5990a027865a7cf68ffb68dbf54e03be4409e53adda4657dc": {
+    "key": "dcde451f97a394c5990a027865a7cf68ffb68dbf54e03be4409e53adda4657dc",
+    "kind": "observations",
+    "name": "observations-46226472459.tar.gz",
+    "optional": true,
+    "partial": false,
+    "published": "2026-11-29T04:51:12Z",
+    "url": "https://api.github.com/repos/lcricc/enduro-weather-engine/releases/assets/807143109"
+  },
   "dd2da25b22f55fd061cf39160cea0a42f2550fd8315e504272ebb0b90db53b30": {
     "key": "dd2da25b22f55fd061cf39160cea0a42f2550fd8315e504272ebb0b90db53b30",
     "kind": "observations",
@@ -1171,6 +1234,15 @@
     "published": "2026-11-14T13:04:30Z",
     "url": "https://api.github.com/repos/lcricc/enduro-weather-engine/actions/artifacts/14114423509/zip"
   },
+  "f19e97c37263b4aff7bebea0566ce014727618b456c3ccab3fee7df38097f3a7": {
+    "key": "f19e97c37263b4aff7bebea0566ce014727618b456c3ccab3fee7df38097f3a7",
+    "kind": "forecasts",
+    "name": "artifact-15298740321.zip",
+    "optional": true,
+    "partial": true,
+    "published": "2026-11-29T06:05:02Z",
+    "url": "https://api.github.com/repos/lcricc/enduro-weather-engine/actions/artifacts/15298740321/zip"
+  },
   "f5f09324908130802bb8caf110b37270d071a2b49bfdd8b61ce033be2d249615": {
     "key": "f5f09324908130802bb8caf110b37270d071a2b49bfdd8b61ce033be2d249615",
     "kind": "forecasts",
@@ -1233,6 +1305,15 @@
     "partial": false,
     "published": "2026-11-20T10:46:19Z",
     "url": "https://api.github.com/repos/lcricc/enduro-weather-engine/releases/assets/771451308"
+  },
+  "fd712a2aa03f1896718345a8dae5bc769bd8e96485e6d91b86aad93d19144517": {
+    "key": "fd712a2aa03f1896718345a8dae5bc769bd8e96485e6d91b86aad93d19144517",
+    "kind": "observations",
+    "name": "observations-46196671212.tar.gz",
+    "optional": true,
+    "partial": false,
+    "published": "2026-11-28T22:28:53Z",
+    "url": "https://api.github.com/repos/lcricc/enduro-weather-engine/releases/assets/806215470"
   },
   "fdaa286ec679f45c32ceb78eaa037644b34258e14d7876321c92badab7095338": {
     "key": "fdaa286ec679f45c32ceb78eaa037644b34258e14d7876321c92badab7095338",
