@@ -18,6 +18,7 @@ import urllib.parse
 import urllib.request
 from collections import Counter
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -64,9 +65,12 @@ FIELDS = [
 BATCH_SIZE = 25
 MAX_WEIGHTED_CALLS = 4500
 WEIGHTED_CALLS_PER_SECOND = 8
-MAX_COMBINED_STATIONS = 3900
-COMBINED_BUDGET = 9900
-COMBINED_CALLS_PER_SECOND = 1.25
+COMBINED_BUDGET = 4500
+COMBINED_CALLS_PER_SECOND = 1.0
+# Reserve five batches for retries and incomplete responses.
+COMBINED_BATCH_WEIGHT = BATCH_SIZE * max(1, len(MODELS) * len(VARIABLES) / 10)
+MAX_COMBINED_STATIONS = (int(COMBINED_BUDGET / COMBINED_BATCH_WEIGHT) - 5) * BATCH_SIZE
+MAX_QUOTA_WAIT_SECONDS = 300
 
 NOW = datetime.now(timezone.utc)
 STAMP = NOW.strftime("%Y%m%dT%H%M%SZ")
@@ -158,6 +162,27 @@ class ForecastBudget:
         self.calls = total
 
 
+def quota_wait(headers):
+    delays = []
+    now = time.time()
+    for name in ("Retry-After", "X-RateLimit-Reset"):
+        value = headers.get(name)
+        if not value:
+            continue
+        try:
+            delay = float(value)
+            if name == "X-RateLimit-Reset" and delay >= 1_000_000_000:
+                delay -= now
+        except ValueError:
+            try:
+                delay = parsedate_to_datetime(value).timestamp() - now
+            except (ValueError, TypeError, OverflowError):
+                continue
+        if math.isfinite(delay):
+            delays.append(max(1, delay))
+    return max(delays, default=None)
+
+
 def fetch(params, budget):
     url = (
         "https://api.open-meteo.com/v1/forecast?"
@@ -190,9 +215,20 @@ def fetch(params, budget):
             ):
                 raise
 
+            if exc.code == 429:
+                with exc:
+                    headers = {k: v for k, v in exc.headers.items()
+                               if k.lower().startswith("x-ratelimit-") or k.lower() == "retry-after"}
+                    reason = exc.read(1024).decode("utf-8", errors="replace")
+                    delay = quota_wait(exc.headers)
+                print(f"Open-Meteo 429 | estimated usage {budget.calls}/{budget.max_calls} | "
+                      f"headers={headers!r} | body={reason!r}", flush=True)
+                if attempt == 3 or delay is None or delay > MAX_QUOTA_WAIT_SECONDS:
+                    raise ForecastQuotaExceeded("Open-Meteo quota reached; partial archive retained") from exc
+                time.sleep(delay)
+                continue
+
             if attempt == 3:
-                if exc.code == 429:
-                    raise ForecastQuotaExceeded("Open-Meteo quota reached") from exc
                 raise
 
             retry = exc.headers.get(
