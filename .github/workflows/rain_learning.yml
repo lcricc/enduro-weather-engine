@@ -1,20 +1,6 @@
 name: ENDURO Historical Rain Calibration
 on:
   workflow_dispatch:
-  pull_request:
-    paths:
-      - .github/workflows/rain_learning.yml
-  schedule:
-    - cron: '35 6 * * *'
-  push:
-    branches: [main]
-    paths:
-      - .github/workflows/rain_learning.yml
-      - calibrate_rain.py
-      - rain_learning_sources.py
-      - meteohub_approved_metadata.json
-      - validate_meteohub.py
-      - data/geography/**
 permissions:
   contents: read
   actions: read

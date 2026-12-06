@@ -3,12 +3,6 @@ name: ENDURO MeteoHub Scientific Validation
 
 on:
   workflow_dispatch:
-  workflow_run:
-    workflows:
-      - ENDURO Permanent Archive
-    types:
-      - completed
-    branches: [main]
 
 permissions:
   contents: read
